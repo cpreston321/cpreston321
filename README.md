@@ -6,7 +6,7 @@ I am a self taught ***_Software Engineer_***. I started my coding journey around
 
 ## **About me**
 
-💼 Software Engineer at [Veritone](https://veritone.com)
+💼 Software Engineer
 
 📂 Top Projects
  - ✨ [Rogue Discs](https://roguediscs.com/) - _E-Commerce Site for Discs Golf Enthusiast_.
